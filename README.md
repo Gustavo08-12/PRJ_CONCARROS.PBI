@@ -25,9 +25,9 @@ O relatório é alimentado pelas seguintes fontes:
 
 As principais medidas calculadas incluem:
 
-1.  **Faturamento** Soma dos salários dos funcionários.
-2.  **Ticket Médio:** Soma da quantidade de faltas dos funcionários.
-3.  **Média dos Salários dos Clientes:** Especificação entre funcionários.
+1.  **Faturamento**.
+2.  **Ticket Médio:**.
+3.  **Média dos Salários dos Clientes:**.
 
 
 
